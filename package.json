@@ -1,0 +1,24 @@
+{
+  "name": "backendengineeringlab_2415000330",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arpita13112006/BackendEngineeringLab_2415000330.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/arpita13112006/BackendEngineeringLab_2415000330/issues"
+  },
+  "homepage": "https://github.com/arpita13112006/BackendEngineeringLab_2415000330#readme",
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0"
+  }
+}
